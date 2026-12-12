@@ -1,6 +1,6 @@
 {
-  "fuente": "Workflow ASEP (1).docx",
-  "estado": "version actualizada indicada como definitiva por el usuario",
+  "fuente": "Workflow ASEP (3).docx",
+  "estado": "version pulida indicada como definitiva por el usuario",
   "cantidad_declarada": 100,
   "cantidad_encontrada": 99,
   "numeros_faltantes": [
@@ -39,25 +39,25 @@
     },
     {
       "numero": 6,
-      "activador": "Hola, ASEP",
+      "activador": "ASEP",
       "seccion": "SALUDOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 7,
-      "activador": "Quisiera consultar",
+      "activador": "consultar",
       "seccion": "SALUDOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 8,
-      "activador": "¿Me pueden ayudar?",
+      "activador": "Ayuda",
       "seccion": "SALUDOS",
       "respuesta": "Hola, gracias por contactarnos.\nClaro que sí. Somos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 9,
-      "activador": "Tengo una consulta",
+      "activador": "consulta",
       "seccion": "SALUDOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y en que te puedo ayudar?"
     },
@@ -69,181 +69,181 @@
     },
     {
       "numero": 11,
-      "activador": "¿A qué se dedica ASEP?",
+      "activador": "¿A qué se dedican?",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 12,
-      "activador": "¿Qué hacen ustedes?",
+      "activador": "¿Qué hacen?",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 13,
-      "activador": "¿Cuál es el objetivo de ASEP?",
+      "activador": "Objetivo",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 14,
-      "activador": "¿Apoyan a emprendedores?",
+      "activador": "Apoyan a emprendedores",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nEfectivamente. Somos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 15,
-      "activador": "¿Dónde los conozco mejor?",
+      "activador": "¿Dónde los conozco?",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 16,
-      "activador": "Quiero saber más de ASEP",
+      "activador": "Saber de ASEP",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 17,
-      "activador": "¿Qué tipo de organización son?",
+      "activador": "Tipo de organización",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 18,
-      "activador": "¿Tienen página oficial?",
+      "activador": "Tienen página",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 19,
-      "activador": "¿Qué información tienen?",
+      "activador": "Qué información tienen",
       "seccion": "ASEP",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nConoce más acerca de cómo lo hacemos en https://asep.pe/quienes-somos/\n¿Como te llamas y en que te puedo ayudar?"
     },
     {
       "numero": 20,
-      "activador": "Tengo una idea de negocio",
+      "activador": "Idea de negocio",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 21,
-      "activador": "Estoy empezando un negocio",
+      "activador": "Empezando un negocio",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu negocio para poder ayudarte?"
     },
     {
       "numero": 22,
-      "activador": "No sé cómo iniciar",
+      "activador": "Iniciar comenzar",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 23,
-      "activador": "Quiero formalizar mi idea",
+      "activador": "Formalizar mi idea",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 24,
-      "activador": "Busco recursos para empezar",
+      "activador": "Recursos para empezar",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 25,
-      "activador": "Estoy pensando abrir un negocio",
+      "activador": "Abrir un negocio",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 26,
-      "activador": "Quiero aprender a emprender",
+      "activador": "Quiero emprender",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 27,
-      "activador": "Necesito orientación inicial",
+      "activador": "Necesito orientación",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 28,
-      "activador": "¿Cómo empiezo?",
+      "activador": "Cómo empiezo",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu idea de negocio para poder ayudarte?"
     },
     {
       "numero": 29,
-      "activador": "Quiero fortalecer mi negocio",
+      "activador": "Fortalecer mi negocio",
       "seccion": "EMPRENDER",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Como te llamas y cuéntame acerca de tu negocio para poder ayudarte?"
     },
     {
       "numero": 30,
-      "activador": "Quiero afiliarme a ASEP",
+      "activador": "Afiliarme",
       "seccion": "AFILIACIÓN",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 31,
-      "activador": "¿Dónde solicito afiliación?",
+      "activador": "Afiliación",
       "seccion": "AFILIACIÓN",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 32,
-      "activador": "Envíenme el enlace para afiliarme",
+      "activador": "Enlace para afiliarme",
       "seccion": "AFILIACIÓN",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 33,
-      "activador": "¿Cómo me hago miembro?",
+      "activador": "Miembro",
       "seccion": "AFILIACIÓN",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\nO asociarte pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde encontrarás también el detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\nO asociarte pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde podrás acceder al detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 34,
-      "activador": "Quiero formar parte de ASEP",
+      "activador": "Formar parte",
       "seccion": "AFILIACIÓN",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\nO asociarte, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde encontrarás también el detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\nO asociarte, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde podrás acceder al detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 35,
-      "activador": "¿Cómo me registro como asociado?",
+      "activador": "Asociado",
       "seccion": "AFILIACIÓN",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/.\nO asociarte pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde encontrarás también el detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/.\nO asociarte pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde podrás acceder al detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 36,
-      "activador": "¿Hay formulario de afiliación?",
+      "activador": "Formulario de afiliación",
       "seccion": "AFILIACIÓN",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 37,
-      "activador": "Quiero unirme a la comunidad",
+      "activador": "Unirme a la comunidad",
       "seccion": "AFILIACIÓN",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/.\nO asociarte pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde encontrarás también el detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/.\nO asociarte pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/, donde podrás acceder al detalle de cada uno de nuestros tres planes.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 38,
-      "activador": "¿Dónde inicio el registro?",
+      "activador": "Dónde me registro",
       "seccion": "AFILIACIÓN",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 39,
-      "activador": "¿Cómo ingreso a la membresía?",
+      "activador": "Ingreso a la membresía",
       "seccion": "AFILIACIÓN",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes asociarte a nuestra comunidad pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 40,
-      "activador": "¿Qué gano al afiliarme?",
+      "activador": "Qué gano al afiliarme",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte, de manera gratuita, a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
@@ -255,25 +255,25 @@
     },
     {
       "numero": 42,
-      "activador": "¿Tienen talleres para asociados?",
+      "activador": "¿Talleres para asociados?",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEfectivamente, como asociado a nuestra comunidad a través de cualquiera de nuestros tres planes, cuentas con el beneficio de participar en nuestros talleres. El detalle de todos los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 43,
-      "activador": "¿Hay mentorías para miembros?",
+      "activador": "Mentorías",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEfectivamente, como asociado a nuestra comunidad, a través de cualquiera de nuestros tres planes, cuentas con el beneficio de acceder de manera gratuita a mentorías con más de 60 mentores especialistas. El detalle de todos los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\nPara los miembros afiliados el costo de cada sesión de mentoría es de S/.49.00\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 44,
-      "activador": "¿Puedo participar en ferias?",
+      "activador": "Participar en ferias",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEfectivamente, como asociado a nuestra comunidad, a través de cualquiera de nuestros tres planes, cuentas con el beneficio de participar de manera gratuita en nuestras ferias virtuales por Facebook Live. El detalle de todos los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 45,
-      "activador": "¿Qué actividades ofrece la membresía?",
+      "activador": "Actividades membresía",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nComo asociado a nuestra comunidad, a través de cualquiera de nuestros tres planes, cuentas con los siguientes beneficios que encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
@@ -285,324 +285,324 @@
     },
     {
       "numero": 47,
-      "activador": "¿Qué beneficios hay para emprendedores?",
+      "activador": "Beneficios para emprendedores",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes, pagando una membresía anual, El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 48,
-      "activador": "¿Puedo conocer beneficios antes?",
+      "activador": "Beneficios",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nClaro que sí. Puedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 49,
-      "activador": "¿ASEP organiza webinars?",
+      "activador": "Organiza webinars",
       "seccion": "BENEFICIOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nClaro que sí. Organizamos webinars acerca de distintos temas de interés para nuestra comunidad. Puedes afiliarte de manera gratuita a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales, medio donde los anunciamos\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 50,
-      "activador": "¿La afiliación tiene costo?",
+      "activador": "La afiliación tiene costo",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 51,
-      "activador": "¿Cuánto cuesta asociarme?",
+      "activador": "Cuesta asociarme",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes asociarte a nuestra comunidad, a través de cualquiera de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 52,
-      "activador": "¿Hay cuota mensual?",
+      "activador": "Cuota mensual",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNo, puedes asociarte a nuestra comunidad, a través de cualquiera de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 53,
-      "activador": "¿Cuál es el precio anual?",
+      "activador": "Precio anual",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes asociarte a nuestra comunidad, a través de cualquiera de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 54,
-      "activador": "¿Hay opciones gratuitas?",
+      "activador": "Opciones gratuitas",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos. Somos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nClaro que sí. Puedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar házmelo saber"
     },
     {
       "numero": 55,
-      "activador": "¿Cuáles son las condiciones?",
+      "activador": "Condiciones",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 56,
-      "activador": "¿El costo sigue igual?",
+      "activador": "Costo igual",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSí, puedes asociarte a nuestra comunidad, a través de cualquiera de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 57,
-      "activador": "¿Qué opciones de afiliación hay?",
+      "activador": "Opciones de afiliación",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 58,
-      "activador": "¿Dónde consulto tarifas?",
+      "activador": "Tarifas",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 59,
-      "activador": "¿Hay algún pago para afiliarme?",
+      "activador": "Pago para afiliarme",
       "seccion": "COSTOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNo, puedes afiliarte de manera gratuita a nuestra comunidad a través del siguiente enlace: https://asep.pe/registro/ para recibir nuestras comunicaciones semanales.\nO asociarte a uno de nuestros tres planes, pagando una membresía anual. El costo dependerá del plan que elijas, y los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 60,
-      "activador": "Quiero información de Academia ASEP",
+      "activador": "Información Academia",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nActualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nActualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 61,
       "activador": "¿Qué cursos tienen?",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nActualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn la Academia enseñamos Modelos de Negocio, Asesoría legal-contable-tributaria, Marketing digital y Comercial, Gestión Financiera, Presentación a Inversionistas y Red de Contactos. Sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 62,
-      "activador": "¿Enseñan modelos de negocio?",
+      "activador": "Modelo de negocio",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Modelos de Negocio en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Modelos de Negocio en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 63,
-      "activador": "¿Tienen cursos de marketing?",
+      "activador": "Marketing",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Marketing en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Marketing en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 64,
-      "activador": "¿Hay formación en metodologías ágiles?",
+      "activador": "Metodologías ágiles",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Metodologías Ágiles en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Metodologías Ágiles en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 65,
-      "activador": "¿Enseñan gestión financiera?",
+      "activador": "Gestión financiera",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Gestión Financiera en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Gestión Financiera en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 66,
-      "activador": "¿Hay talleres de negociación?",
+      "activador": "Negociación",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Negociación en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi enseñamos Negociación en la Academia, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 67,
-      "activador": "¿Tienen capacitación para emprendedores?",
+      "activador": "Capacitación emprendedores",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 68,
-      "activador": "¿Qué temas se ven?",
+      "activador": "Temas",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn la Academia enseñamos Modelos de Negocio, Asesoría legal-contable-tributaria, Marketing digital y Comercial, Gestión Financiera, Presentación a Inversionistas y Red de Contactos. Sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn la Academia enseñamos Modelos de Negocio, Asesoría legal-contable-tributaria, Marketing digital y Comercial, Gestión Financiera, Presentación a Inversionistas y Red de Contactos. Sin embargo, actualmente no contamos con un programa o taller en curso.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 69,
       "activador": "¿Cómo me inscribo?",
       "seccion": "ACADEMIA",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara inscribirte en nuestros próximos cursos o talleres, debes estar atento a nuestras próximas convocatorias. Así que te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara inscribirte en nuestros próximos cursos o talleres, debes estar atento a nuestras próximas convocatorias. Así que te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 70,
-      "activador": "¿Cuándo es el próximo webinar?",
+      "activador": "Próximo webinar",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nActualmente no tenemos programado un próximo webinar.\nPara enterarte de nuestra próxima convocatoria, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nActualmente no tenemos programado un próximo webinar.\nPara enterarte de nuestra próxima convocatoria, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 71,
-      "activador": "¿Tienen ferias?",
+      "activador": "Tienen ferias",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, sin embargo, aún no tenemos programada la próxima feria.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, sin embargo, aún no tenemos programada la próxima feria.\nPara enterarte de nuestras próximas convocatorias, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 72,
-      "activador": "¿Dónde veo las actividades?",
+      "activador": "Veo actividades",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 73,
-      "activador": "¿Cómo me registro a un evento?",
+      "activador": "Registro evento",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara inscribirte en nuestros próximos eventos, debes estar atento a nuestras convocatorias. Así que te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara inscribirte en nuestros próximos eventos, debes estar atento a nuestras convocatorias. Así que te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 74,
-      "activador": "¿Dónde publican talleres?",
+      "activador": "Publican talleres",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestros próximos talleres, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestros próximos talleres, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 75,
       "activador": "¿Hay networking?",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestro próximo evento de networking, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestro próximo evento de networking, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 76,
-      "activador": "¿Las actividades son virtuales?",
+      "activador": "Actividades virtuales",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nLas mentorías y las ferias son virtuales, y los eventos de networking son presenciales.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nLas mentorías y las ferias son virtuales, y los eventos de networking son presenciales.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 77,
-      "activador": "¿Dónde se realizará el evento?",
+      "activador": "Se realizará el evento",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara saber dónde se realizará nuestro próximo evento, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara saber dónde se realizará nuestro próximo evento, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 78,
-      "activador": "¿Todavía hay cupos?",
+      "activador": "Hay cupos",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, y para participar te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestra convocatoria y puedas registrarte. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/ donde publicamos la invitación."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, y para participar te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestra convocatoria y puedas registrarte. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/ donde publicamos la invitación.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 79,
-      "activador": "¿Cómo me entero de nuevas actividades?",
+      "activador": "Nuevas actividades",
       "seccion": "EVENTOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 80,
-      "activador": "¿Cuál es el correo de ASEP?",
+      "activador": "Correo ASEP",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nNuestro correo corporativo es info@asep.pe y nuestra web www.asep.pe."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNuestro correo corporativo es info@asep.pe y nuestra web www.asep.pe.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 81,
-      "activador": "¿Cómo contacto con ustedes?",
+      "activador": "Contacto",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nNuestro correo corporativo es info@asep.pe, WhatsApp +51 931665781 y nuestra web www.asep.pe."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNuestro correo corporativo es info@asep.pe, WhatsApp +51 931665781 y nuestra web www.asep.pe.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 82,
-      "activador": "¿Cuáles son sus redes sociales?",
+      "activador": "Redes sociales",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nNuestra web es www.asep.pe y nuestras RRSS https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNuestra web es www.asep.pe y nuestras RRSS https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 83,
-      "activador": "¿Tienen Instagram?",
+      "activador": "Instagram",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nSi, https://www.instagram.com/asepperu/, nuestra web es www.asep.pe y nuestro Facebook https://www.facebook.com/AsepPeru/"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, https://www.instagram.com/asepperu/, nuestra web es www.asep.pe y nuestro Facebook https://www.facebook.com/AsepPeru/\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 84,
-      "activador": "¿Tienen LinkedIn?",
+      "activador": "LinkedIn",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nSi, https://www.linkedin.com/company/asociaci-n-de-emprendedores-de-per-asep/, nuestro Instagram es https://www.instagram.com/asepperu/, nuestra web es www.asep.pe y nuestro Facebook https://www.facebook.com/AsepPeru/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, https://www.linkedin.com/company/asociaci-n-de-emprendedores-de-per-asep/, nuestro Instagram es https://www.instagram.com/asepperu/, nuestra web es www.asep.pe y nuestro Facebook https://www.facebook.com/AsepPeru/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 85,
-      "activador": "¿Dónde está su Linktree?",
+      "activador": "Linktree",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nSi, la ubicas en nuestra bio de Instagram https://www.instagram.com/asepperu/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi, la ubicas en nuestra bio de Instagram https://www.instagram.com/asepperu/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 86,
-      "activador": "No me abre un enlace",
+      "activador": "Enlace",
       "seccion": "CANALES",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y que tipo de enlace no puedes abrir?"
     },
     {
       "numero": 87,
-      "activador": "¿Cuál es el teléfono?",
+      "activador": "Teléfono",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nNuestro teléfono y WhatsApp es el +51 931665781. Nuestro correo corporativo es info@asep.pe, y nuestra web www.asep.pe."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNuestro teléfono y WhatsApp es el +51 931665781. Nuestro correo corporativo es info@asep.pe, y nuestra web www.asep.pe.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 88,
-      "activador": "¿Dónde veo sus publicaciones?",
+      "activador": "Publicaciones",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/ https://www.linkedin.com/company/asociaci-n-de-emprendedores-de-per-asep/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPara enterarte de nuestras próximas actividades, te invito a afiliarte de manera gratuita a nuestra comunidad, a través del siguiente enlace: https://asep.pe/registro/, para recibir nuestras comunicaciones. Y seguirnos en nuestras RRSS también https://www.facebook.com/AsepPeru/ https://www.instagram.com/asepperu/ https://www.linkedin.com/company/asociaci-n-de-emprendedores-de-per-asep/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 89,
-      "activador": "Quiero escribirles por correo",
+      "activador": "Correo",
       "seccion": "CANALES",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nNuestro correo corporativo es info@asep.pe, WhatsApp +51 931665781 y nuestra web www.asep.pe."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nNuestro correo corporativo es info@asep.pe, WhatsApp +51 931665781 y nuestra web www.asep.pe.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 90,
-      "activador": "¿Dónde leo las preguntas frecuentes?",
+      "activador": "Preguntas frecuentes",
       "seccion": "RECURSOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y en que te puedo ayudar?\nLas preguntas frecuentes las encuentras en el siguiente enlace: https://asep.pe/preguntas/."
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nLas preguntas frecuentes las encuentras en el siguiente enlace: https://asep.pe/preguntas/.\n¿Como te llamas?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 91,
-      "activador": "¿ASEP da asesoría para emprender?",
+      "activador": "Asesoría para emprender",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nSi damos asesoría para emprender. Como asociado a nuestra comunidad, a través de cualquiera de nuestros tres planes, cuentas con el beneficio de acceder de manera gratuita a mentorías (asesorías) con más de 60 mentores especialistas. El detalle de todos los beneficios los encontrarás en el siguiente enlace: https://asep.pe/membresia/\nPara los miembros afiliados el costo de cada sesión de mentoría es de S/.49.00\n¿Cuál es tu nombre?\nSi hay algo más en que te pueda ayudar, házmelo saber"
     },
     {
       "numero": 92,
-      "activador": "Busco información para crecer",
+      "activador": "Información para crecer",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y que tipo de información en particular requieres para poder ayudarte?"
     },
     {
       "numero": 93,
-      "activador": "¿ASEP da préstamos?",
+      "activador": "Préstamos",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn ASEP no otorgamos prestamos porque somos una organización sin fines de lucro.\n¿Cuál es tu nombre y para qué tipo de costo o gasto lo requieres, tal vez pueda ayudarte de otra manera?"
     },
     {
       "numero": 94,
-      "activador": "¿Garantizan financiamiento?",
+      "activador": "Financiamiento",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn ASEP no garantizamos financiamiento porque somos una organización sin fines de lucro.\n¿Cuál es tu nombre y para qué tipo de costo o gasto lo requieres, tal vez pueda ayudarte de otra manera?"
     },
     {
       "numero": 95,
-      "activador": "¿Dónde busco concursos?",
+      "activador": "Concursos",
       "seccion": "RECURSOS",
-      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes encontrar en información sobre concursos en la web de Proinnovate.\n¿Cuál es tu nombre y qué tipo de concursos estas buscando, tal vez pueda ayudarte de otra manera?"
+      "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nPuedes encontrar información sobre concursos en la web de Proinnovate.\n¿Cuál es tu nombre y qué tipo de concursos estas buscando, tal vez pueda ayudarte de otra manera?"
     },
     {
       "numero": 96,
-      "activador": "¿Me ayudan con inversión?",
+      "activador": "Inversión",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn ASEP no invertimos porque somos una organización sin fines de lucro.\n¿Cuál es tu nombre y para qué tipo de costo o gasto la requieres, tal vez pueda ayudarte de otra manera?"
     },
     {
       "numero": 97,
-      "activador": "¿Tienen información legal?",
+      "activador": "Información legal",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y qué tipo de información legal requieres para poder ayudarte?"
     },
     {
       "numero": 98,
-      "activador": "¿Dan asesoría tributaria?",
+      "activador": "Asesoría tributaria",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\nEn ASEP si brindamos asesoría tributaria.\n¿Cuál es tu nombre y qué tipo en particular de asesoría requieres para poder ayudarte?"
     },
     {
       "numero": 99,
-      "activador": "¿Dónde veo recursos para negocios?",
+      "activador": "Recursos para negocios",
       "seccion": "RECURSOS",
       "respuesta": "Hola, gracias por contactarnos.\nSomos la Asociación de Emprendedores del Perú, y nuestro propósito es impulsar el crecimiento de los pequeños negocios en nuestro país.\n¿Cuál es tu nombre y qué tipo de recursos (humanos, financieros, tecnológicos) estas buscando para poder ayudarte?"
     }
   ],
-  "acuse_handoff": "Gracias por escribir a ASEP. Tu consulta requiere revisión del equipo y la derivaremos para su atención. No compartas contraseñas, datos bancarios ni documentos sensibles por este chat.",
+  "acuse_handoff": "Hola, gracias por contactarnos.",
   "casos_handoff": [
     {
       "id": "H01",

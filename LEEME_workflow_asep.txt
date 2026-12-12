@@ -1,16 +1,16 @@
-PAQUETE ACTUALIZADO DEL WORKFLOW ASEP
+PAQUETE INTEGRADO - WORKFLOW ASEP (3)
 
 Contenido:
 - main_working.py: asistente local que clasifica y muestra la respuesta fija correspondiente.
-- workflow_asep_definitivo.json: casos y textos extraidos de Workflow ASEP (1).docx.
+- workflow_asep_definitivo.json: activadores y textos extraidos de Workflow ASEP (3).docx.
 
-Para ejecutarlo:
+Ejecucion:
 1. Extrae todos los archivos del ZIP en una misma carpeta.
 2. Abre PowerShell en esa carpeta.
 3. Ejecuta: python main_working.py
 
 El programa local prepara y muestra la respuesta; no la envia a WhatsApp ni se conecta a Kapso o Railway.
 
-El DOCX actualizado ya incluye el activador 010. Al contar los activadores, encontré 99: falta el número 100. El programa informa este detalle y deriva los mensajes que no reconoce a revisión humana.
+El DOCX declara 100 casos y contiene 99 activadores. Falta el numero 100. Los mensajes que no reconoce se derivan a revision humana.
 
-Las respuestas se conservan del DOCX. Revisarlas con ASEP antes de automatizarlas con clientes.
+Los textos se conservaron del DOCX. Revisarlos con ASEP antes de activar automatizaciones para clientes.
